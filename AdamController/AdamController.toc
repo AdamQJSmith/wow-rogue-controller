@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Adam Controller Layout - Rogue
+## Notes: Type /aclayout preview on a Rogue to check your gamepad setup before installing.
+## Version: 2.7.0
+## SavedVariablesPerCharacter: AdamControllerDB
+Layout.lua
+Rotation.lua
+Review.lua
+Advisor.lua

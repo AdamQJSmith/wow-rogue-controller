@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 764" width="1120" height="764" role="img">
+<title>Set 3 • Utility controller map</title>
+<desc>Each group mirrors the buttons in your hand. Hold the triggers in the center column.</desc>
+<rect width="1120" height="764" rx="24" fill="#0c1320"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<text x="32" y="42" fill="#b8adff" font-size="18" font-weight="700" text-anchor="start">ROGUE   /   03</text>
+<text x="200" y="44" fill="#f0f5fc" font-size="29" font-weight="600" text-anchor="start">Utility</text>
+<text x="1087" y="41" fill="#c4d2e5" font-size="17" font-weight="500" text-anchor="end">Change sets   ·   Both bumpers + D-pad Left or Right</text>
+<text x="239" y="85" fill="#b8adff" font-size="15" font-weight="700" text-anchor="middle">D-PAD</text>
+<text x="560" y="85" fill="#b8adff" font-size="15" font-weight="700" text-anchor="middle">HOLD</text>
+<text x="881" y="85" fill="#b8adff" font-size="15" font-weight="700" text-anchor="middle">FACE BUTTONS</text>
+<rect x="18" y="100" width="1084" height="144" rx="12" fill="#141f31"/>
+<rect x="466" y="117" width="188" height="110" rx="12" fill="#0d1727"/>
+<text x="560" y="166" fill="#b8adff" font-size="20" font-weight="700" text-anchor="middle">No trigger</text>
+<text x="560" y="194" fill="#c4d2e5" font-size="16" font-weight="500" text-anchor="middle">Default</text>
+<rect x="232" y="149" width="14" height="46" rx="3" fill="#8098b7"/>
+<rect x="216" y="165" width="46" height="14" rx="3" fill="#8098b7"/>
+<text x="117" y="178" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Sprint</text>
+<text x="239" y="133" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Stealth</text>
+<text x="361" y="178" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Kick</text>
+<text x="239" y="223" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Sap</text>
+<circle cx="881" cy="155" r="6.5" fill="#b8adff"/>
+<circle cx="864" cy="172" r="6.5" fill="#b8adff"/>
+<circle cx="898" cy="172" r="6.5" fill="#b8adff"/>
+<circle cx="881" cy="189" r="6.5" fill="#b8adff"/>
+<text x="759" y="178" fill="#aec0d5" font-size="18" font-weight="500" text-anchor="middle">Interact</text>
+<text x="881" y="133" fill="#aec0d5" font-size="18" font-weight="500" text-anchor="middle">Inspect</text>
+<text x="1003" y="178" fill="#aec0d5" font-size="18" font-weight="500" text-anchor="middle">Back</text>
+<text x="881" y="223" fill="#aec0d5" font-size="18" font-weight="500" text-anchor="middle">Jump</text>
+<rect x="18" y="250" width="1084" height="144" rx="12" fill="#192639"/>
+<rect x="466" y="267" width="188" height="110" rx="12" fill="#0d1727"/>
+<text x="560" y="316" fill="#b8adff" font-size="20" font-weight="700" text-anchor="middle">Left trigger</text>
+<text x="560" y="344" fill="#c4d2e5" font-size="16" font-weight="500" text-anchor="middle">LT / ZL / L2</text>
+<rect x="232" y="299" width="14" height="46" rx="3" fill="#8098b7"/>
+<rect x="216" y="315" width="46" height="14" rx="3" fill="#8098b7"/>
+<text x="117" y="328" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">First Aid</text>
+<text x="239" y="283" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Cooking</text>
+<text x="361" y="328" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Basic Campfire</text>
+<text x="239" y="373" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Find Herbs</text>
+<circle cx="881" cy="305" r="6.5" fill="#b8adff"/>
+<circle cx="864" cy="322" r="6.5" fill="#b8adff"/>
+<circle cx="898" cy="322" r="6.5" fill="#b8adff"/>
+<circle cx="881" cy="339" r="6.5" fill="#b8adff"/>
+<text x="759" y="328" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Vanish</text>
+<text x="881" y="283" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Shank</text>
+<text x="1003" y="328" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Healing potion</text>
+<text x="881" y="373" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Self bandage</text>
+<rect x="18" y="400" width="1084" height="144" rx="12" fill="#141f31"/>
+<rect x="466" y="417" width="188" height="110" rx="12" fill="#0d1727"/>
+<text x="560" y="466" fill="#b8adff" font-size="20" font-weight="700" text-anchor="middle">Right trigger</text>
+<text x="560" y="494" fill="#c4d2e5" font-size="16" font-weight="500" text-anchor="middle">RT / ZR / R2</text>
+<rect x="232" y="449" width="14" height="46" rx="3" fill="#8098b7"/>
+<rect x="216" y="465" width="46" height="14" rx="3" fill="#8098b7"/>
+<text x="117" y="478" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Gouge</text>
+<text x="239" y="433" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Evasion</text>
+<text x="361" y="478" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Kidney Shot</text>
+<text x="239" y="523" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Blind</text>
+<circle cx="881" cy="455" r="6.5" fill="#b8adff"/>
+<circle cx="864" cy="472" r="6.5" fill="#b8adff"/>
+<circle cx="898" cy="472" r="6.5" fill="#b8adff"/>
+<circle cx="881" cy="489" r="6.5" fill="#b8adff"/>
+<text x="759" y="478" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Fishing</text>
+<text x="881" y="433" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Pick Lock</text>
+<text x="1003" y="478" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Disarm Trap</text>
+<text x="881" y="523" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Poisons</text>
+<rect x="18" y="550" width="1084" height="144" rx="12" fill="#192639"/>
+<rect x="466" y="567" width="188" height="110" rx="12" fill="#0d1727"/>
+<text x="560" y="616" fill="#b8adff" font-size="20" font-weight="700" text-anchor="middle">Both triggers</text>
+<text x="560" y="644" fill="#c4d2e5" font-size="16" font-weight="500" text-anchor="middle">Left + right</text>
+<rect x="232" y="599" width="14" height="46" rx="3" fill="#8098b7"/>
+<rect x="216" y="615" width="46" height="14" rx="3" fill="#8098b7"/>
+<text x="117" y="628" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Shadowmeld</text>
+<text x="239" y="583" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Distract</text>
+<text x="361" y="628" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Garrote</text>
+<text x="239" y="673" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Elune&#x27;s Light</text>
+<circle cx="881" cy="605" r="6.5" fill="#b8adff"/>
+<circle cx="864" cy="622" r="6.5" fill="#b8adff"/>
+<circle cx="898" cy="622" r="6.5" fill="#b8adff"/>
+<circle cx="881" cy="639" r="6.5" fill="#b8adff"/>
+<text x="759" y="628" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Mount</text>
+<text x="881" y="583" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Pick Pocket</text>
+<text x="1003" y="628" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Food</text>
+<text x="881" y="673" fill="#f0f5fc" font-size="18" font-weight="600" text-anchor="middle">Hearthstone</text>
+<text x="32" y="737" fill="#aec0d5" font-size="15" font-weight="500" text-anchor="start">Face order   /   left, top, right, bottom</text>
+<text x="1086" y="737" fill="#b8adff" font-size="16" font-weight="600" text-anchor="end">Xbox   X Y B A      •      Switch   Y X A B      •      PS   Square  Triangle  Circle  Cross</text>
+</g>
+</svg>

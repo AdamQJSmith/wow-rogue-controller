@@ -1,0 +1,38 @@
+ROGUE CONTROLLER   /   WoW Forever   /   English client
+
+1. Close WoW. Put this whole AdamController folder inside
+   World of Warcraft\_forever_\Interface\AddOns\
+   Check for AddOns\AdamController\AdamController.toc
+2. Connect your controller, open Forever and enable Adam Controller Layout - Rogue.
+   In game, choose Esc > Options > Gameplay > Gamepad and enable the Gamepad UI.
+3. On your Rogue, out of combat with an empty cursor, type /aclayout preview
+   Take screenshots if you want a separate record of your current sets.
+4. /aclayout install  saves your original positions and replaces eligible slots
+   on all three gamepad sets. It creates character macros and enables updates.
+5. Choose one label style for the suggestions.
+   Xbox           /acdps keys xbox
+   Switch         /acdps keys switch
+   PlayStation    /acdps keys ps
+6. /aclayout check  compares all 84 positions. Empty slots can be correct.
+   /acdps demo      previews learned moves on Combat set 1 while dismounted.
+   The add-on highlights a button. You press it.
+
+Hold both bumpers and tap D-pad Left or Right to change sets.
+Release both bumpers. Hold the trigger first, then tap a button.
+Set 1 Combat    Set 2 Special    Set 3 Utility
+
+D-pad Up for Stealth, Right for Kick.
+Right trigger + left face button to build points on Set 1.
+Right trigger + right face button for Eviscerate on Set 1.
+Right trigger + bottom face button for Throw on Set 1.
+Both triggers + left face button for Mount, top for Pick Pocket.
+Both triggers + bottom face button on Set 3 for Hearthstone.
+
+To undo, run /aclayout restore before removing the add-on. Generated macros
+remain in /macro. Review them before removing any. Keep your saved settings.
+
+All spells and button diagrams
+https://github.com/AdamQJSmith/wow-rogue-controller/blob/main/docs/buttons.md
+
+Full setup and recovery
+https://github.com/AdamQJSmith/wow-rogue-controller/blob/main/docs/setup.md
